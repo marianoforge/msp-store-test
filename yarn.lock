@@ -1762,18 +1762,23 @@
     tailwindcss "^3.4.3"
     vite "^5.4.14"
 
-"@medusajs/admin-sdk@2.11.3":
-  version "2.11.3"
-  resolved "https://registry.yarnpkg.com/@medusajs/admin-sdk/-/admin-sdk-2.11.3.tgz#7128283785bed79c870f2426ffa514a23ac59437"
-  integrity sha512-x/maPB4U6Uj++abRDtcwg0ANqs15Pav4Y+4KmHDfCKl5aNTX4i6uAu2FTL+v/fgcNAg+RJz18DkODvhnkbhgyA==
+"@medusajs/admin-sdk@2.13.3":
+  version "2.13.3"
+  resolved "https://registry.yarnpkg.com/@medusajs/admin-sdk/-/admin-sdk-2.13.3.tgz#300a0d0ba32cd2895a32f8d9f7512279d574c95a"
+  integrity sha512-XE7R2OLMsoLqnTh6GHxI8wShwv/j02pKxpOPc4/D+Zy133xy2XYfg+d8keI68V6t+HIrGHcIO04nju6psBhegw==
   dependencies:
-    "@medusajs/admin-shared" "2.11.3"
+    "@medusajs/admin-shared" "2.13.3"
     zod "3.25.76"
 
 "@medusajs/admin-shared@2.11.3":
   version "2.11.3"
   resolved "https://registry.yarnpkg.com/@medusajs/admin-shared/-/admin-shared-2.11.3.tgz#34bc9446a70f029a1e994b25584a082048b6f88b"
   integrity sha512-svzguDkuo/k0iG7ce05xkPTtC9+hmSqTWl6cfx/4q0vzpx5RGaVzGvWMcSEHavNnGWj7WhkAHBwvNdOqnN3ETw==
+
+"@medusajs/admin-shared@2.13.3":
+  version "2.13.3"
+  resolved "https://registry.yarnpkg.com/@medusajs/admin-shared/-/admin-shared-2.13.3.tgz#559c1479c52f48e363d33e90616f6f8ec42096b1"
+  integrity sha512-FLZMxH2pBy8o5XJTifgMTxnY6W8ke1skXr3fX02APjiySCdmegiUnok8u70KGVRQNU7rfPyvApldh9ZffvDNxw==
 
 "@medusajs/admin-vite-plugin@2.11.3":
   version "2.11.3"
